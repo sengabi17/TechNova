@@ -1,0 +1,553 @@
+/*The * indicates that the following selectors will be applied to the intier elements */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+body {
+    background: linear-gradient(to top, #001aff, #ff004f, rgb(245, 0, 245), rgb(252, 0, 0));
+}
+
+::-webkit-scrollbar {
+    width: 18px;
+    background-color: #000;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(to bottom, #001aff, #ff004f, rgb(245, 0, 245), rgb(252, 0, 0));
+}
+
+.active {
+    color: rgb(0, 183, 255);
+    text-decoration: none;
+    font-weight: bold;
+}
+/*This section is to hide the x-axis, preventing the bottom scrolling*/
+body , html {
+    overflow-x: hidden;
+}
+/*This section is for the navigation section*/
+.navbar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    padding: 20px;
+    color: whitesmoke;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+}
+
+.nav-links li {
+    margin: 0 30px;
+}
+
+.nav-links a {
+    color: whitesmoke;
+    transition: .4s ease;
+}
+
+.nav-links a:hover {
+    background: #ff004f;
+    padding: 5px;
+    border-radius: 45px;
+}
+/*This is the header section with the background image*/
+header {
+    width: 100vw;
+    height: 100vh;
+    background-image: url('../Images/software-development-life-cycle.jpg');
+    background-position: bottom;
+    background-size: cover;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+header .title {
+    font-size: 45px;
+}
+
+header .title p {
+    font-size: 20px;
+}
+
+header .title {
+    margin-bottom: 115px;
+}
+
+.btn {
+    padding: 8px 15px;
+    background: #ff0051ef;
+    border-radius: 30px;
+    color: whitesmoke;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    font-size: 30px;
+}
+
+.btn2 {
+    margin-top: -18px;
+    padding: 8px 15px;
+    background: #ff0051ef;
+    border-radius: 30px;
+    color: whitesmoke;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    font-size: 30px;
+}
+
+h6 {
+    color: #fff;
+}
+
+.menu-btn {
+    position: absolute;
+    top: 30px;
+    right: 30px;
+    width: 40px;
+    cursor: pointer;
+    display: none;
+    border-radius: 10px;
+}
+
+section {
+    width: 80%;
+    margin: 80px auto;
+}
+
+.title {
+    text-align: center;
+    font-size: 4vmin;
+    color: white;
+}
+
+.title  p {
+    color: #fff;
+}
+
+#about {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5em;
+}
+
+#about img {
+    margin-right: 60px;
+    width: 30vw;
+    border-radius: 1em;
+}
+
+.about-box {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    gap: 2em;
+}
+
+.about-box h1 {
+    color: white;
+    font-size: 3em;
+    margin-left: 40px;
+}
+
+.about-box h3 {
+    margin-left: 40px;
+    opacity: 0.8;
+    color: white;
+}
+
+.header {
+    text-align: center;
+    font-size: 3em;
+    margin: 0.5em 0;
+    color: white;
+}
+
+#services {
+  padding: 30px 0;
+}
+
+.sub-title{
+    text-align: center;
+    font-size: 3em;
+    margin: 0.5em 0;
+    color: white;
+}
+
+
+.services-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  grid-gap: 40px;
+  margin-top: 50px;
+}
+
+.services-list div {
+  border: 4px solid pink;
+  background: linear-gradient(to bottom, #001aff, rgb(245, 0, 245));
+  padding: 40px;
+  font-size: 13px;
+  font-weight: 300;
+  border-radius: 10px;
+  transition:  background 0.5s, transform 0.5s;
+}
+
+img {
+  width: 200px;
+  border-radius: 15px;
+}
+
+.services-list div h2 {
+  font-size: 30px;
+  font-weight: 500;
+  margin-bottom: 15px;
+}
+
+.services-list div h2 {
+    color: #fff;
+}
+
+.services-list div:hover {
+  background: #ff004f;
+  transform: translateY(-10px);
+}
+
+h1 span{
+    color: red;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2.8em;
+}
+
+form .input-box {
+    display: flex;
+    flex-direction: column;
+    align-items: baseline;
+    gap: 1em;
+}
+
+.input-box span {
+    font-size: 20px;
+    color: #ff004f;
+}
+
+form input {
+    font-size: 1.3em;
+    padding: 1em 5em;
+    border-radius: 0.5em;
+    border: none;
+    outline: none;
+    border: 2px solid rgb(133, 136, 138);
+}
+
+form textarea {
+    font-size: 1.6em;
+    padding: 1em 5em;
+    border-radius: 0.5em;
+    border: none;
+    outline: none;
+    border: 2px solid rgb(133, 136, 138);
+}
+
+textarea span {
+    font-size: 20px;
+}
+
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10em;
+    bottom: 0;
+    width: 100%;
+    padding: 5em 15%;
+    background: linear-gradient(to right, #001aff, #ff004f, rgb(245, 0, 245), rgb(252, 0, 0));
+}
+
+.col-left {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+.col-box {
+    display: flex;
+    align-items: center;
+    gap: 1em;
+}
+
+.col-box i {
+    font-size: 2em;
+}
+
+.col-box span {
+    font-size: 1.2em;
+}
+
+.col-right {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    max-width: 500px;
+}
+
+.col-right span{
+    font-size: 1.3em;
+}
+
+span {
+    color: white;
+}
+
+.input-box h1 {
+    font-size: 19px;
+    color: #fff;
+    margin-bottom: 2px;
+}
+
+/*This is the section where a success or an error message. It appears weather the user enterd a valid or invalid 
+information like: email, password and more. This is to alert the user to weather they message was succesfully received,
+without it the user will have no idea if they followed the right or wrong format*/
+
+/*This is the section in which we manupilate the menu for mobile view. This is where we make use of adjusting,
+changing colors and many more, to fit according to the device screen and width and heigt*/
+
+@media only screen and (max-width:850px){
+    .menu-btn {
+        display: block;
+    }
+    .navbar {
+        padding: 0;
+    }
+    .logo {
+        position: absolute;
+        top: 30px;
+        left: 30px;
+    }
+    .nav-links {
+        flex-direction: column;
+        width: 100%;
+        height: 100vh;
+        justify-content: center;
+        background: transparent;
+        backdrop-filter: blur(6px);
+        background-position: bottom;
+        background-size: cover;
+        margin-top: -900px;
+        transition: all 0.5s ease;
+        background: linear-gradient(to bottom, #001aff, #ff004f, rgb(245, 0, 245), rgb(252, 0, 0));
+    
+    }
+
+    .mobile-menu {
+        margin-top: 0px;
+    }
+    .nav-links li {
+        margin: 30px auto;
+    }
+
+    header .title {
+        font-size: 20px;
+    }
+
+    header .title .btn {
+        font-size: 18px;
+    }
+
+    .btn {
+        font-size: 18px;
+    }
+
+    .btn2 {
+    margin-top: 1px;
+    padding: 8px 15px;
+    background: #ff0051ef;
+    border-radius: 30px;
+    color: whitesmoke;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    font-size: 10px;
+}
+
+    .nav-links a:hover {
+    background: #01118a;
+    padding: 5px;
+    border-radius: 45px;
+   }
+    
+   .about-box h1 {
+    margin-left: 70px;
+   }
+
+   .about-box h1 {
+    font-size: 30px;
+   }
+
+   .about-box h3 {
+    margin-left: 70px;
+   }
+
+    h3 {
+    font-size: 11px;
+   }
+
+   #about img {
+    margin-right: 60px;
+    width: 140px;
+    border-radius: 1em;
+   }
+
+     header {
+    width: 100vw;
+    height: 100vh;
+    background-image: url('../Images/2114898-2160x3840-iphone-4k-information-technology-background-image.jpg');
+    background-position: bottom;
+    background-size: cover;
+  }
+
+  header .title {
+    font-size: 25px;
+    margin-top: 140px;
+  }
+
+  header .title p {
+    font-size: 18px;
+  }
+
+   header .title {
+    margin-bottom: 20px;
+  }
+
+   header .btn {
+    padding: 8px 15px;
+    
+    border-radius: 30px;
+    color: whitesmoke;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    font-size: 30px;
+    
+ }
+
+ form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+}
+
+form .input-box {
+    display: flex;
+    flex-direction: column;
+    align-items: baseline;
+    gap: 4px;
+}
+
+.input-box span {
+    color: #ff004f;
+}
+
+.input-box h1 {
+    font-size: 17px;
+    color: #fff;
+    margin-bottom: 2px;
+}
+
+form input {
+    font-size: 12px;
+    padding: 1em 5em;
+    border-radius: 0.5em;
+    border: none;
+    outline: none;
+    border: 2px solid rgb(133, 136, 138);
+}
+
+form textarea {
+    font-size: 10px;
+    padding: 1em 5em;
+    border-radius: 0.5em;
+    border: none;
+    outline: none;
+    border: 2px solid rgb(133, 136, 138);
+}
+
+textarea h1 {
+    font-size: 18px;
+
+}
+/*This is the section in which we manupilate the menu for mobile view. This is where we make use of adjusting,
+changing colors and many more, to fit according to the device screen and width and heigt*/
+
+@media(max-width:768px) {
+    #about-us h1 {
+        font-size: 2.5em;
+    }
+
+    #about0us h3 {
+        font-size: 1.5em;
+    }
+
+    #about-us img{
+        width: 32vw;
+    }
+
+    #services .header {
+        font-size: 3em;
+    }
+
+    #contact-us .header {
+        font-size: 3em;
+    }
+
+    #contact-us .input-box span {
+        font-size: 1.2em;
+    }
+
+    .input-box input {
+        padding: 0.5em 1em;
+    }
+
+    .input-box textarea {
+        padding: 0.6em 1.6em;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 5em;
+        align-items: baseline;
+    }
+
+    .col-right span {
+        margin-left: 20px;
+    }
+ }
+}
+
+
+
